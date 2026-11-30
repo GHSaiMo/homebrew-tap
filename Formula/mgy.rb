@@ -1,4 +1,3 @@
-Downloading checksums.txt for v1.3.0 from GHSaiMo/antigravity-mobile...
 class Mgy < Formula
   desc "Open-source local E2EE gateway for Multigravity (Google Antigravity mobile companion)"
   homepage "https://multigravity.app/"
