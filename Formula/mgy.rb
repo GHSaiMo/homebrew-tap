@@ -1,28 +1,28 @@
 class Mgy < Formula
   desc "Open-source local E2EE gateway for Multigravity (Google Antigravity mobile companion)"
   homepage "https://multigravity.app/"
-  version "1.3.6"
+  version "1.3.7"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-darwin-arm64.tar.gz"
-      sha256 "9821549fde8ea9bb4ab9233d28489b2567b65d18fdb439d6db45ea7df37ec748"
+      sha256 "eb615f1b42ef3835a3941f62a7509501d723ecca98c1d3b47b99129a7598d53d"
     end
     on_intel do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-darwin-amd64.tar.gz"
-      sha256 "3360d678fb2e2642f8ec6c91f0fd0d3e7c5cdc27b4a7a0fdbb235c3cb8b059e2"
+      sha256 "f728260325ad175cc3933f0fdb1cb6b426a99cb463a710e456b49b8750a4938b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-linux-arm64.tar.gz"
-      sha256 "26147ee81ca967a1d8a996cd9bf67f21336b2407f76b5a0e869526b269d0bc62"
+      sha256 "491514ab69207ea50f6b119e460166287a59c4fe44ca791a2cc73494a0774d00"
     end
     on_intel do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-linux-amd64.tar.gz"
-      sha256 "917b8272d505476e2c6bc82841f8864cf93a4836bd6569cd2620a2778e702360"
+      sha256 "9b3237836464dff39ede0691c8b49a7b4a113481c99875fcd4ebfe8acd2e3de0"
     end
   end
 
