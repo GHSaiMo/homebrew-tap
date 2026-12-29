@@ -1,28 +1,28 @@
 class Mgy < Formula
   desc "Open-source local E2EE gateway for Multigravity (Google Antigravity mobile companion)"
   homepage "https://multigravity.app/"
-  version "1.3.9"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-darwin-arm64.tar.gz"
-      sha256 "0e8406d4424b79017e800af4c345602f39b53ee8591e5d106439139c4e643a5f"
+      sha256 "e3ba16d3b50f1070cd314a840c6fbf6992ff6fcba34ac32c834c14cb3994e2be"
     end
     on_intel do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-darwin-amd64.tar.gz"
-      sha256 "968b3c6501c40ffd543b7ae4bafdab74b7c9136f70bb5e353be68f623b870878"
+      sha256 "08c192e145e02be77135378633fe3cd7d2665ff901394436a822b0e82de33ad8"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-linux-arm64.tar.gz"
-      sha256 "97e396c7ec1b1e825cd840033e52296247c5e63756a5841f00ca929c5b818eea"
+      sha256 "322beac7ae1d98879cf0332b8eab538dd6952f2bcb9a196f89a48feb0c16c218"
     end
     on_intel do
       url "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v#{version}/multigravity-linux-amd64.tar.gz"
-      sha256 "082a9d5b6a1141e5f81e1fae5d3df8a3fc58488705c6ff35f9b0c7911078359a"
+      sha256 "cec75a3be99882ab33eefd9f06c2a9b1e8a46d005656345f510263e7eb8f6579"
     end
   end
 
@@ -32,10 +32,14 @@ class Mgy < Formula
 
   def caveats
     <<~EOS
-      Start the Multigravity gateway and print your pairing QR code:
+      For a new installation, start the gateway in a private terminal:
         mgy
 
-      Install as a background service (auto-start on login):
+      Already running? Check status and pair locally (keep the code private):
+        mgy service status
+        mgy pair
+
+      For auto-start, stop the foreground process first, then run:
         mgy service install
 
       Upgrade later with Homebrew:
